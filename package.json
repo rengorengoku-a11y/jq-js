@@ -1,1 +1,0 @@
-{"bin":{"jq-js":"src/index.js"},"description":"A jq (JSON processor) clone in plain JavaScript with no dependencies — built for make.fun's \"jq in JavaScript desk round\" (spec-jq).","engines":{"node":">=22.18"},"license":"MIT","name":"jq-js","scripts":{"start":"node src/index.js","test":"node --test test/jq.test.mjs"},"type":"module","version":"0.1.0"}
