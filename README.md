@@ -131,3 +131,9 @@ that leaf's own files and the shared core, as the campaign requires.
    if any form asks for payment**; stop and re-check instead.
 4. No wallet needs to be linked to enter; a Solana wallet is only needed
    later to claim a prize if this entry places.
+
+[![make.fun · desk-spec-jq-20261127](https://make.fun/badge/desk-spec-jq-20261127.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![rank](https://make.fun/badge/desk-spec-jq-20261127/rengorengoku-a11y/jq-js/rank.svg)](https://make.fun/bounty/desk-spec-jq-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![reward](https://make.fun/badge/desk-spec-jq-20261127/rengorengoku-a11y/jq-js/reward.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+
+[View this entry on make.fun](https://make.fun/bounty/desk-spec-jq-20261127)
